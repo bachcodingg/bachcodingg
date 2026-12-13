@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Vo Gia Bach
 
-Software engineering student in my 3rd year. B.Sc. at **LUT University** (Finland), exchange in Informatics at **TUM** (Munich).
+Software engineering grad student. B.Sc. at **LUT University** (Finland), exchange in Informatics at **TUM** (Munich).
 
 I build full-stack web apps, CI/CD pipelines and LLM tooling. My research is on AI-assisted software engineering and code quality.
 
